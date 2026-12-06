@@ -1,0 +1,22 @@
+{
+  "name": "ZENARIA Lo-Rate",
+  "project": "Zenaria",
+  "operator": "Zenaria team",
+  "website": "https://zenaria.ru",
+  "page": "https://zenaria.ru/x4",
+  "page_es": "https://zenaria.ru/es/x4",
+  "game": "MU Online",
+  "version": "Season 6 Episode 3",
+  "classes": 10,
+  "experience_rate": 4,
+  "master_experience_rate": 1,
+  "item_drop_percent_per_kill": 15,
+  "excellent_item_percent": 0.01,
+  "newcomer_bonus": {"start_rate": 9, "decrease_per_reset": 0.5, "base_rate_from_resets": 10, "base_rate": 4},
+  "clients": ["Windows", "Mac (native)", "Android"],
+  "shared_account_with": ["Zenaria x40", "Zenaria x200"],
+  "pre_opening": "server wiped before opening; money purchases return to the same account",
+  "opening": "2026-12-11T19:00:00+03:00",
+  "discord": "https://discord.gg/brp7YYMEQ3",
+  "telegram": "https://t.me/muzenaria"
+}
